@@ -117,9 +117,9 @@ CAUTION:
 | 7       | Custom PCB                               | 5 (MOQ)  | 1.62        | 8.1               | https://jlcpcb.com         |
 | 8       | Custom 3D Printed Mold for Epoxy Body    | 2 (MOQ)  | 0.75        | 1.5               | https://robu.in            |
 | 9       | M3 Screws (Optional)                     | 1 Pack   | 6           | 6                 | https://amzn.in/d/0ekErpgh |
-| 10      | Solder Kit                               | 1        | 15          | 15                | https://amzn.in/d/07fQQ1Hm |
-| 11      | Basic digital multimeter                 | 1        | 7           | 7                 | https://amzn.in/d/0fzYlGG9 |
-| 12      | Hot glue gun                             | 1        | 8           | 8                 | https://amzn.in/d/03nPoVvg |
+| 10      | Solder Kit (Optional)              | 1        | 15          | 15                | https://amzn.in/d/07fQQ1Hm |
+| 11      | Basic digital multimeter (Optional)      | 1        | 7           | 7                 | https://amzn.in/d/0fzYlGG9 |
+| 12      | Hot glue gun (Optional)            | 1        | 8           | 8                 | https://amzn.in/d/03nPoVvg |
 | 13      | Epoxy resin                              | 1        | 10.5        | 10.5              | https://amzn.in/d/0f16AWgr |
 | 14      | Carabiner Loop (Optional)                | 1 Pack   | 2           | 2                 | https://amzn.in/d/0eZ1jVlo |
 |         | Shipping and Taxes                       |          |             | 12                |                            |
