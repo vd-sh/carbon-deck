@@ -6,6 +6,7 @@
 ><img src="Assets/Journal-Images/Screenshot-2026-11-22-154925.png" alt="Joural Entry 1a" width="500">
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-11-22-154953.png" alt="Joural Entry 1b" width="500">
+>
 
 >**20 November 2026** <br>
 >**Journal 2** <br>
