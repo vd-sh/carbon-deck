@@ -7,7 +7,7 @@
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-11-22-154953.png" alt="Joural Entry 1b" width="500">
 >
-
+---
 >**20 November 2026** <br>
 >**Journal 2** <br>
 >**~3 hrs 15 mins** <br><br>
@@ -17,7 +17,7 @@
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-11-22-155244.png" alt="Joural Entry 2b" width="500">
 >
-
+---
 >**20 November 2026** <br>
 >**Journal 3** <br>
 >**~1 hrs 25 mins**
@@ -30,7 +30,7 @@
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-11-22-155357.png" alt="Joural Entry 3b" width="500">
 >
-
+---
 >**20 November 2026** <br>
 >**Journal 4** <br>
 >**~1 hrs 40 mins**
@@ -51,7 +51,7 @@
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-11-22-155709.png" alt="Joural Entry 4f" width="500">
 >
-
+---
 >**21 November 2026** <br>
 >**Journal 5** <br>
 **~2 hrs 25 mins**
@@ -71,7 +71,7 @@
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-11-22-155821.png" alt="Joural Entry 5c" width="500">
 >
-
+---
 >**21 November 2026** <br>
 >**Journal 6** <br>
 >**~2 hrs 51 mins**<br><br>
@@ -107,7 +107,7 @@
 >
 ><img src="Assets/Screenshot-2026-11-22-113725.png" alt="Joural Entry 6a" width="500">
 >
-
+---
 >**21 November 2026** <br>
 >**Journal 7** <br>
 >**~4 hrs 49 mins**<br><br>
@@ -115,7 +115,7 @@
 >
 ><img src="Assets/Journal-Images/Screenshot-2026-11-22-160110.png" alt="Joural Entry 7a" width="500">
 >
-
+---
 >**22 November 2026** <br>
 >**Journal 8** <br>
 >**~3 hrs**<br><br>
@@ -129,6 +129,6 @@
 >
 ><img src="Assets/Screenshot-2026-11-22-074234.png" alt="Joural Entry 8d" width="500">
 >
-
+---
 >**Summary:**<br>
 >Worked about 21-24 hrs. Completed the design in two days overall. Loved the process. Outcomes: polished keypad.
